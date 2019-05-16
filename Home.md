@@ -6,7 +6,7 @@ Pedagogy apps is a performance management tools for education professionals. It 
 
 # Architecture
 
-Pedagogy is developed using flask, a web framework written in Python. It implements MVC as its architectural pattern. The apps uses a MySQL database as the database production, and a masked version stored in SQLite as the development production.
+Pedagogy is developed using flask, a web framework written in Python. It implements MVC as its architectural pattern. The apps uses a MySQL database as the database production, and a masked version stored in SQLite as the development database.
 
 # Getting Started
 
@@ -24,7 +24,7 @@ conda activate envname
 Replace `envname` as any environment name of your choice. Then, proceed to downloading all packages stored in `requirements.txt` file within the repository into your newly-made environment using `pip` command.
 
 ```
-pip install -f "requirements.txt"
+pip install -r "requirements.txt"
 ```
 
 ## Starting Application
